@@ -1,0 +1,8 @@
+{
+  "description": "One joke about Monday mornings for make.fun's Monday Morning Punchlines bounty",
+  "license": "MIT",
+  "main": "main.ts",
+  "name": "monday-morning-entry",
+  "type": "module",
+  "version": "1.0.0"
+}
